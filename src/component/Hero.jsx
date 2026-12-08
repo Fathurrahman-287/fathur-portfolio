@@ -32,7 +32,7 @@ function Hero() {
             </div>
 
             <div className="hero-image">
-                <img src="././public/Profile-pic.png" alt="Fathur"/>
+                <img src="/Profile-pic.png" alt="Fathur"/>
             </div>
 
         </section>
