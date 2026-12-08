@@ -1,6 +1,9 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
 /* NAVBAR */
-
-
 .navbar {
   position: fixed;
   top: 25px;
